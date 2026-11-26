@@ -295,3 +295,16 @@ This work is supported with Cloud TPUs from Google's [TPU Research Cloud (TRC)](
 - [neos-ts](https://github.com/DarkNeos/neos-ts)
 - [yugioh-ai](https://github.com/melvinzhang/yugioh-ai)
 - [yugioh-game](https://github.com/tspivey/yugioh-game)
+
+<!-- station-x-repository-guide:start -->
+
+## Guía de esta copia
+
+### Componentes
+[ygoenv](./ygoenv) contiene el entorno, [ygoai](./ygoai) el código del agente y [ygoinf](./ygoinf) los componentes de inferencia. [mcts](./mcts) agrupa búsqueda de jugadas. [docs](./docs) ofrece documentación de apoyo.
+### Preparación y reproducción
+Consulta la instalación original para preparar dependencias, datos y entorno. [setup.py](./setup.py), [Makefile](./Makefile), [xmake.lua](./xmake.lua) y [Dockerfile](./Dockerfile) documentan opciones de build y ejecución. Al repetir un experimento, registra revisión, configuración, conjunto de datos y versión del modelo.
+### Alcance de resultados
+Distingue entre la ejecución del entorno, el entrenamiento y la evaluación del agente. Los resultados dependen de la configuración de la revisión y del material usado.
+
+<!-- station-x-repository-guide:end -->
